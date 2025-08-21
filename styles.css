@@ -59,7 +59,7 @@ a:hover svg path {
 
 @media (max-width: 960px) {
 	.portfolio {
-		padding: 20px;
+		padding: 0;
 	}
 }
 
@@ -92,6 +92,7 @@ a:hover svg path {
 
 	.portfolio__wrapper_img {
 		height: 500px;
+		border-radius: 0 0 30px 30px;
 	}
 }
 
@@ -235,7 +236,7 @@ a:hover svg path {
 
 @media (max-width: 960px) {
 	.portfolio__facts {
-		left: 20px;
+		left: 15px;
 		top: 20px;
 	}
 }
